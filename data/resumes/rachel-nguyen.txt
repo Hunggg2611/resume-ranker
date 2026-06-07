@@ -1,0 +1,40 @@
+RACHEL NGUYEN
+rnguyen.pm@gmail.com
+Seattle, WA | 206-555-0174
+
+PMP Certified | CSM | ITIL v4 Foundation
+
+SUMMARY:
+Experienced project manager with 7 yrs managing cross-functional technology projects. Managed portfolios up to $8M. Agile/Scrum & Waterfall. Led teams of 5-25 across US, India, and Philippines. Strong stakeholder management and risk mitigation skills.
+
+EXPERIENCE
+
+Amazon Web Services (AWS)
+Technical Program Manager, L6		Feb 2022 - Present
+>> Own delivery of 3 concurrent service launches (each $1.5-3M budget)
+>> Coordinate across 25+ engineers, 4 product managers, 2 UX designers
+>> Reduced launch cycle time by 30% by implementing streamlined approval workflows
+>> Manage dependencies across 8 internal service teams
+>> Present bi-weekly status to VP-level stakeholders
+>> Drove adoption of Jira Advanced Roadmaps across the org (150+ users)
+
+Expedia Group
+Senior Project Manager			2019-2022
+- Led migration of legacy booking platform to microservices (18-month, $4.2M program)
+- Managed offshore team of 15 developers in Bangalore
+- Implemented Agile transformation for 3 Waterfall teams
+- Reduced project delivery defects by 42% through improved QA processes
+- Stakeholder management across product, engineering, marketing, legal, and finance
+
+Deloitte Consulting
+Business Analyst -> Project Coordinator	2017-2019
+* Supported 4 large-scale ERP implementations (SAP, Oracle)
+* Created project plans, RAID logs, and status reports
+* Facilitated requirements gathering workshops with client stakeholders
+* Promoted from BA to Project Coordinator after 10 months
+
+EDUCATION
+MBA, University of Washington (Foster School), 2022
+BS Information Systems, University of Washington, 2017
+
+TOOLS: Jira, Confluence, Asana, MS Project, Smartsheet, Miro, Lucidchart, Tableau, SQL (basic), Slack, Teams

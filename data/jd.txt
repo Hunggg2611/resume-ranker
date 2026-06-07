@@ -1,0 +1,25 @@
+Senior Software Engineer — Full Stack
+
+About Us:
+We're a fast-growing SaaS company building the next-generation project management platform. Our stack is React, Node.js, and PostgreSQL on AWS.
+
+Responsibilities:
+- Design and build scalable full-stack features end to end
+- Lead technical design reviews and mentor junior engineers
+- Own CI/CD pipelines and deployment infrastructure
+- Collaborate with product and design to define technical requirements
+- Write clean, well-tested code with high coverage
+
+Requirements:
+- 5+ years of professional software development experience
+- Strong proficiency in JavaScript/TypeScript, React, and Node.js
+- Experience with relational databases (PostgreSQL preferred)
+- Familiarity with AWS services (EC2, S3, Lambda, RDS)
+- Experience with Docker, CI/CD pipelines, and automated testing
+- Track record of mentoring junior developers
+
+Nice to Have:
+- Experience with microservices architecture
+- GraphQL experience
+- PMP or Scrum certifications
+- Contributions to open source projects

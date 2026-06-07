@@ -1,0 +1,44 @@
+ALEX   CHEN
+alex.chen92@gmail.com | (408) 555-0147 | linkedin.com/in/alexchen92 | github.com/achen92
+
+ABOUT ME:
+full stack dev with 6+ yrs building web apps. Currently at TechFlow working on their main SaaS platform (React/Node). Previously was at a startup called DataPulse where I basically built their entire frontend from scratch. I like clean code and shipping fast.
+
+TECHNICAL SKILLS
+-javascript, typescript, react, next.js, node.js
+-Python (Django, Flask)
+-postgresql, mongodb, redis
+-AWS (EC2, S3, Lambda, RDS)
+- Docker & Kubernetes
+-CI/CD (GitHub Actions, Jenkins)
+- REST APIs, GraphQL
+
+WORK EXPERIENCE
+
+TechFlow Inc.  -  Senior Software Engineer
+jan 2021 - present
+* Led redesign of the main dashboard - reduced load time by 62%
+* Built real-time notification system using WebSockets serving 50K+ concurrent users
+*mentored 3 junior devs
+* Implemented automated testing pipeline, coverage went from 34% to 89%
+*architected microservices migration from monolithic Rails app
+
+DataPulse (Startup) -- Frontend Engineer
+2018 - 2020
+-Built the entire customer-facing dashboard from scratch using React
+-Integrated 15+ third-party APIs (Stripe, Twilio, SendGrid etc.)
+- Reduced bundle size by 45% through code splitting and lazy loading
+-worked directly with CEO on product roadmap
+
+CodeBridge Solutions | Junior Developer | 2016-2018
+    * Developed internal tools using PHP/Laravel
+    * Maintained legacy jQuery codebase and gradually migrated to React
+    *fixed 200+ bugs across 3 production apps
+
+EDUCATION
+B.S. Computer Science, San Jose State University, 2016
+  GPA: 3.4
+
+CERTIFICATIONS
+-AWS Solutions Architect Associate (2022)
+-Meta Front-End Developer Professional Certificate

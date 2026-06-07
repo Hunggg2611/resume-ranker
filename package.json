@@ -1,0 +1,15 @@
+{
+  "name": "resume-ranker",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI-powered resume ranking agent for recruiters — rank candidates against a job description with fit scores, reasoning, and cost tracking",
+  "scripts": {
+    "extract": "node src/extract.js",
+    "score": "node src/score.js",
+    "rank": "node src/rank.js",
+    "eval": "node src/eval.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "jd": "data/jd.txt",
+  "description": "Senior Full-Stack Software Engineer — React/Node/AWS/PostgreSQL",
+  "labels": [
+    { "file": "alex-chen.txt", "expected_rank": 1, "note": "Direct match: 6+ yrs full-stack, React/Node/AWS, mentoring, microservices" },
+    { "file": "rachel-nguyen.txt", "expected_rank": 2, "note": "Adjacent: TPM at AWS, technical context, but PM not engineer" },
+    { "file": "priya-patel.txt", "expected_rank": 3, "note": "Some overlap: basic HTML/CSS, analytics, but marketing not engineering" },
+    { "file": "jordan-taylor.txt", "expected_rank": 4, "note": "Entry-level, no engineering experience, business degree" },
+    { "file": "maria-santos.txt", "expected_rank": 5, "note": "Completely different field: nursing, no tech skills" }
+  ]
+}
